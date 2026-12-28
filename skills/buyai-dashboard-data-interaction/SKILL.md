@@ -44,6 +44,8 @@ Only when the route carries an explicit persisted approved
 order is fresh auth, fresh merchant context, fixed read-model or delivery
 service, then the project presentation or provider Adapter.
 
+For enabled product merchant modules, apply [merchant dashboard and storefront acceptance](references/merchant-sync.md) before wiring navigation and data sources.
+
 ## Standalone Entry Evidence
 
 Standalone work checks runnable Dashboard source, desktop/mobile states, the

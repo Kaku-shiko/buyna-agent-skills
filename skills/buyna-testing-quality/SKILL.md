@@ -20,6 +20,8 @@ the full STS, instance, IP, SSM, resource identity, or zero-create gate for an
 unchanged project; an SSM execution/connection failure does not invalidate the
 baseline.
 
+For product-merchant dashboard, payment presentation or category changes, run the applicable checks in [merchant dashboard and storefront acceptance](references/merchant-sync.md) and report any live verification gaps.
+
 ## Verification Modes
 
 Use `FAST_RELEASE` by default. Use `FULL_VERIFICATION` only when the user
