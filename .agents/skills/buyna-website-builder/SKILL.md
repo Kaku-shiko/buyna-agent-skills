@@ -16,6 +16,8 @@ workflow state and `scripts/route-builder.mjs` deterministically selects the
 minimum ready Skills and fixed modules. Project code owns Adapters,
 configuration, framework wiring, and visual presentation.
 
+For product-merchant builds or repairs, apply [merchant dashboard and storefront acceptance](references/merchant-sync.md) during implementation and handoff.
+
 ## Start Or Resume
 
 Create or refresh project-root `AGENTS.md` using
